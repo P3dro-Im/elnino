@@ -17,6 +17,22 @@ served at the site root.
 3. In that browser, go to **`https://breadjs.github.io/elnino/`**. The chain
    starts on its own — watch the Logs panel.
 
+## Local hosting (Windows)
+
+### 1. Run the local server
+
+Requires **Python 3.8 or higher**. Open Command Prompt or PowerShell as Administrator (ensure **UDP 53**, **TCP 80**, and **TCP 443** are allowed in Windows Firewall) and run:
+
+```cmd
+python localhost_elnino.py
+```
+
+### 2. Connect from PS5
+
+1. Set your PS5 **Primary DNS** to your Windows PC's LAN IPv4 address.
+2. Open **Settings → First Option → User's Guide**.
+3. Accept the self-signed certificate prompt if shown.
+
 ## Supported firmware
 
 | Firmware | Status |
